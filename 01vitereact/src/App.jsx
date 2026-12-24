@@ -1,6 +1,13 @@
+import C from "./c"
 function App() {
   return (
-    <h1>Hii i am nitesh kumar shah.</h1>
+    <>
+    <h1>hello hello </h1>
+    <C/>
+    acha hai bhai
+    waah waah
+    
+    </>
   )
 }
 export default App
